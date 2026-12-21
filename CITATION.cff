@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20079: Convex Binge Harm, Minimum Unit Pricing Targeting, SBIRT Net Savings, and Prevention-Treatment Optimality"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20079-alcohol-misuse-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - alcohol-policy
+  - minimum-unit-pricing
+  - sbirt
+  - hlth-20079
