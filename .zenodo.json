@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20079: HLTH-20079: Formal Mathematical Policy Theory for Reducing Alcohol Misuse (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20079</strong> (Audrey L. Begun, John D. Clapp, and The Alcohol Misuse Grand Challenge Collective, <em>Reducing and preventing alcohol misuse and its consequences: A Grand Challenge for social work</em>, <em>IJADR</em> *<em>5</em>*(2). It formalizes idealized mathematical structures related to <strong>HLTH-20079: Formal Mathematical Policy Theory for Reducing Alcohol Misuse (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 1 main theorem is proved: (1) <code>convex_alcohol_harm_binge_penalty</code> (convex alcohol harm binge penalty) establishes <code>let dbar</code>. A concrete exact-rational witness <code>sbirt_rational_witness</code> over <code>RatQ</code> verifies <code>mkQ 0 1 &lt; sbirtNetSavings (mkQ 1 5) (mkQ 4 5) (mkQ 200 1) (mkQ 20 1) (mkQ 10 1)</code>.</p><p>All proofs are machine-checked in <code>AlcoholMisuseResolution.lean</code> (1,240 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20079-alcohol-misuse-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "alcohol",
+    "misuse"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.7895/ijadr.v5i2.223",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
